@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hex and Hearth — a cozy hex tile-placer by Caracara</title>
-  <meta name="description" content="Hex and Hearth is a cozy, no-fail hex tile-placer where you lay tiles and a village grows on them.">
+  <title>Hex and Hearth — a cozy village builder on hex tiles</title>
+  <meta name="description" content="A cozy village builder on hex tiles. Lay tiles, feed your families through winter, and earn new land. No timer, no game over.">
   <meta name="theme-color" content="#F7EEDC" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#2E251A" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://caracara.games/games/hex-and-hearth/">
   <link rel="icon" type="image/png" href="../../assets/img/caracara-mark.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hex and Hearth">
-  <meta property="og:description" content="A cozy, no-fail hex tile-placer. Lay tiles and watch a village grow.">
+  <meta property="og:description" content="A cozy village builder on hex tiles. No timer, no game over.">
   <meta property="og:url" content="https://caracara.games/games/hex-and-hearth/">
   <meta property="og:image" content="https://caracara.games/assets/img/hex-and-hearth-og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -31,7 +31,9 @@
         Caracara
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="#trailer">Screenshot</a>
+        <a href="#game" class="hide-sm">The game</a>
+        <a href="#screenshots" class="hide-sm">Screenshots</a>
+        <a href="press/">Press kit</a>
         <button class="theme-toggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
           <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
@@ -40,40 +42,112 @@
     </div>
   </header>
 
-  <main id="main">
+    <main id="main">
     <section class="game-hero hexfield" aria-labelledby="hh-title">
       <div class="wrap">
         <div>
-          <p class="eyebrow">Cozy hex tile-placer</p>
+          <p class="eyebrow">Cozy village builder</p>
           <h1 id="hh-title">Hex and Hearth</h1>
-          <p class="lede">A cozy, no-fail hex tile-placer where you lay tiles and a village grows on them.</p>
+          <p class="lede">A cozy village builder on hex tiles. Lay tiles, feed your families through winter, and earn new land. No timer, no game over.</p>
           <a class="btn" href="https://store.steampowered.com/app/5249590/" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/></svg>
             Wishlist on Steam
           </a>
+          <p class="note">Coming to Steam for Windows.</p>
         </div>
         <div class="panel gilt">
           <div class="capsule">
-            <!-- Stand-in: a still from the game. Swap for the Steam main capsule (616×353, and 1232×706 for 2x) when it exists. -->
             <img src="../../assets/img/hex-and-hearth-capsule-2x.jpg" srcset="../../assets/img/hex-and-hearth-capsule.jpg 616w, ../../assets/img/hex-and-hearth-capsule-2x.jpg 1232w"
-                 sizes="(max-width: 760px) 90vw, 560px" alt="A village in Hex and Hearth: houses, fields and a river on green hexes" width="616" height="353" fetchpriority="high">
+                 sizes="(max-width: 760px) 90vw, 560px" alt="Hex and Hearth" width="616" height="353" fetchpriority="high">
           </div>
         </div>
       </div>
     </section>
 
-    <section id="trailer" class="section" aria-labelledby="trailer-title">
+    <section id="game" class="section" aria-labelledby="game-title">
       <div class="wrap">
-        <!-- When the trailer is in, this heading and the nav link go back to "Trailer" -->
-        <h2 class="section-title" id="trailer-title"><span>Screenshot</span></h2>
+        <h2 class="section-title" id="game-title"><span>The game</span></h2>
         <div class="trailer">
-          <!-- Until there is a trailer, a still from the game. To swap, keep one of:
-            <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Hex and Hearth trailer" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-            <video src="assets/trailer.mp4" poster="assets/trailer-poster.jpg" controls preload="none"></video>
-            <img src="assets/gameplay.webp" alt="Tiles being placed as a village grows" loading="lazy">
-          -->
-          <img src="../../assets/img/hex-and-hearth-still.jpg" srcset="../../assets/img/hex-and-hearth-still.jpg 1280w, ../../assets/img/hex-and-hearth-still-2x.jpg 1920w"
-               sizes="(max-width: 1160px) 92vw, 1120px" alt="A river winding between farms and houses in Hex and Hearth" width="1280" height="720" loading="lazy">
+          <video class="loop" src="../../assets/hh/video/seasons.mp4" poster="../../assets/hh/video/seasons.jpg" muted loop playsinline preload="none" aria-label="A village through summer, autumn, winter and spring"></video>
+        </div>
+        <p class="intro">Build as many villages as you like, each one different. None of them can be lost.</p>
+        <div class="features">
+        <article class="feature">
+          <div class="feature-media"><video class="loop" src="../../assets/hh/video/placing.mp4" poster="../../assets/hh/video/placing.jpg" muted loop playsinline preload="none" aria-label="Tiles being laid beside a river"></video></div>
+          <div>
+            <h3>Build it your way</h3>
+            <p>Lay a tile on any empty hex. Turn it, move it, change your mind. Raise a hill and run a river down it. Fence a paddock, bridge the water, paint the homes. There is no wrong place for a tile.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-media"><video class="loop" src="../../assets/hh/video/family.mp4" poster="../../assets/hh/video/family.jpg" muted loop playsinline preload="none" aria-label="A family moving into a Cottage"></video></div>
+          <div>
+            <h3>Make it feed itself</h3>
+            <p>Where tiles touch, they work together. A garden feeds the Cottage beside it. A mill turns beside the wheat. Balance fields, forests and mines until the village runs on its own, summer and winter.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-media"><video class="loop" src="../../assets/hh/video/land.mp4" poster="../../assets/hh/video/land.jpg" muted loop playsinline preload="none" aria-label="New land claimed past the border"></video></div>
+          <div>
+            <h3>Win more room</h3>
+            <p>The board starts small. Errands are little building ideas: a row of groves, a lake with an island. Each one pays a hex of new land past the border. They never run out, so the village never stops growing.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-media"><video class="loop" src="../../assets/hh/video/rules.mp4" poster="../../assets/hh/video/rules.jpg" muted loop playsinline preload="none" aria-label="The founding screen with its rules"></video></div>
+          <div>
+            <h3>Change the rules</h3>
+            <p>Every village can play differently. Add disasters, raiders, building sites, hard winters or a travelling trader. Thirteen rules open as you play. Each one makes your tiles worth more stars.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-media"><video class="loop" src="../../assets/hh/video/rankings.mp4" poster="../../assets/hh/video/rankings.jpg" muted loop playsinline preload="none" aria-label="The rankings page, then a visit to a village"></video></div>
+          <div>
+            <h3>Share it, and climb</h3>
+            <p>Every village earns stars for how well its tiles fit together. Two Steam rankings keep score: the most stars, and the most tiles. Share a village and anyone can look around it, alive, with its families at work.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-media"><video class="loop" src="../../assets/hh/video/camera.mp4" poster="../../assets/hh/video/camera.jpg" muted loop playsinline preload="none" aria-label="The camera turning around a village"></video></div>
+          <div>
+            <h3>Sixty villages</h3>
+            <p>Keep a quiet farming valley, a walled town and an island coast side by side. Photo mode lets you turn the camera, choose the hour and the season, and take the picture.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section alt" aria-labelledby="shots-title">
+      <div class="wrap">
+        <h2 class="section-title" id="shots-title"><span>Screenshots</span></h2>
+        <ul class="shots">
+          <li><a href="../../assets/hh/shots/hex-and-hearth-1.jpg"><img src="../../assets/hh/shots/hex-and-hearth-1-s.jpg" alt="A summer village with the build shelf open" width="720" height="405" loading="lazy"></a></li>
+          <li><a href="../../assets/hh/shots/hex-and-hearth-2.jpg"><img src="../../assets/hh/shots/hex-and-hearth-2-s.jpg" alt="Spring fields along a river" width="720" height="405" loading="lazy"></a></li>
+          <li><a href="../../assets/hh/shots/hex-and-hearth-3.jpg"><img src="../../assets/hh/shots/hex-and-hearth-3-s.jpg" alt="An autumn town with golden wheat" width="720" height="405" loading="lazy"></a></li>
+          <li><a href="../../assets/hh/shots/hex-and-hearth-4.jpg"><img src="../../assets/hh/shots/hex-and-hearth-4-s.jpg" alt="The village under snow" width="720" height="405" loading="lazy"></a></li>
+          <li><a href="../../assets/hh/shots/hex-and-hearth-5.jpg"><img src="../../assets/hh/shots/hex-and-hearth-5-s.jpg" alt="A war band at the walls" width="720" height="405" loading="lazy"></a></li>
+          <li><a href="../../assets/hh/shots/hex-and-hearth-6.jpg"><img src="../../assets/hh/shots/hex-and-hearth-6-s.jpg" alt="The Chronicle, the written history of a village" width="720" height="405" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 class="section-title" id="more-title"><span>Small comforts</span></h2>
+        <ul class="comforts">
+          <li>A tutorial village to learn in, at your own pace, and a handbook for later.</li>
+          <li>Each village saves itself every night, and you can save whenever you like.</li>
+          <li>Thirty Steam achievements.</li>
+          <li>A light parchment look and a dark leather one.</li>
+          <li>Fourteen languages: English, Brazilian Portuguese, Spanish, German, French, Italian, Polish, Turkish, Russian, Ukrainian, Simplified Chinese, Traditional Chinese, Japanese and Korean.</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="https://store.steampowered.com/app/5249590/" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/></svg>
+            Wishlist on Steam
+          </a>
+          <a class="press-link" href="press/">Press kit →</a>
         </div>
       </div>
     </section>
@@ -98,6 +172,16 @@
         try { localStorage.setItem("caracara-theme", root.dataset.theme); } catch (e) {}
         sync();
       });
+      // the short loops play only while they are on screen (and not at all for a visitor who asked for less motion)
+      var vids = document.querySelectorAll("video.loop");
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+        vids.forEach(function (v) { v.controls = true; });
+      } else {
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () { e.target.controls = true; }); } else e.target.pause(); });
+        }, { threshold: 0.35 });
+        vids.forEach(function (v) { io.observe(v); });
+      }
       document.getElementById("y").textContent = new Date().getFullYear();
     })();
   </script>

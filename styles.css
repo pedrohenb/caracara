@@ -162,3 +162,7 @@ a:hover { color: inherit; text-decoration-color: currentColor; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* 2026-11-21: one line under a game title */
+.game-item h3:has(+ .game-line) { margin-bottom: .6rem; }
+.game-item .game-line { margin: 0 0 1.5rem; max-width: 40ch; font-size: 1.15rem; }
